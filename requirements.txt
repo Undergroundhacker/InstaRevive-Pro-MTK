@@ -1,0 +1,4 @@
+PyQt5==5.15.9
+pyserial==3.5
+mtkclient@git+https://github.com/bkerler/mtkclient
+pysqlite3
